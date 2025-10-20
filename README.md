@@ -1,1 +1,1 @@
-# SQL-Financial-Sales-Analysis
+This SQL project demonstrates database creation, data import, and analytical querying using real-world financial sales data. It involves building a fact table, importing CSV data with the BULK INSERT command, and performing data manipulation and analysis to extract business insights. The project highlights practical use of SQL in data analysis and reporting.
